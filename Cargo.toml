@@ -1,0 +1,6 @@
+[package]
+name = "rtl_rust_cosim_bench"
+version = "0.1.0"
+edition = "2021"
+description = "Bit-accurate Rust low-precision (MXFP4/E4M3/BF16) reference models, SystemVerilog RTL + SVA, and differential equivalence fuzzing."
+license = "MIT"
